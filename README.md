@@ -217,7 +217,8 @@ kubectl delete clusterrole kube-state-metrics
 
 ## 20. Evidence & Documentation References
 
-- **Screenshots & Index:** [evidence/EVIDENCE_INDEX.md](file:///c:/SSED-ESE/evidence/EVIDENCE_INDEX.md) (21 screenshots in `evidence/`)
-- **Initial Audit:** [docs/INITIAL_AUDIT.md](file:///c:/SSED-ESE/docs/INITIAL_AUDIT.md)
-- **Test Results:** [docs/TEST_RESULTS.md](file:///c:/SSED-ESE/docs/TEST_RESULTS.md)
-- **Completion Report:** [docs/FINAL_COMPLETION_REPORT.md](file:///c:/SSED-ESE/docs/FINAL_COMPLETION_REPORT.md)
+- **Screenshots & Index:** [evidence/EVIDENCE_INDEX.md](evidence/EVIDENCE_INDEX.md) (22 screenshots in `evidence/`)
+- **Initial Audit:** [docs/INITIAL_AUDIT.md](docs/INITIAL_AUDIT.md)
+- **Test Results:** [docs/TEST_RESULTS.md](docs/TEST_RESULTS.md)
+- **Completion Report:** [docs/FINAL_COMPLETION_REPORT.md](docs/FINAL_COMPLETION_REPORT.md)
+- **Final Project Report:** [docs/FINAL_PROJECT_REPORT.pdf](docs/FINAL_PROJECT_REPORT.pdf)master
